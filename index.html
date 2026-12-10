@@ -1,22 +1,124 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
-    <title>Tavafi Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tavafi Software Products</title>
     <style>
-        body { font-family: system-ui, sans-serif; text-align: center; margin-top: 100px; }
-        a { color: #1a73e8; font-size: 1.2em; text-decoration: none; }
-        .pc{text-align:center;}
+        /* General Settings */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #1a1a1a; /* Dark background */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #fff;
+        }
+
+        /* Top Header */
+        .header {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            padding: 20px 40px;
+            background-color: #1a1a1a;
+            border-bottom: 1px solid #333;
+        }
+        
+        .header a {
+            text-decoration: none;
+            color: #e0e0e0;
+            font-size: 24px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: color 0.2s;
+        }
+
+        .header a:hover {
+            color: #ffffff;
+        }
+
+        /* Grid Layout */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 20px;
+            padding: 30px 40px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        /* Card Styles */
+        .card {
+            background-color: #2a2a2a;
+            border: 1px solid #333;
+            border-radius: 6px;
+            overflow: hidden;
+            transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+            cursor: pointer;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            display: flex;
+            flex-direction: column;
+            text-decoration: none;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.6);
+            border-color: #555;
+        }
+
+        /* Image inside Card */
+        .card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Empty Card Placeholders */
+        .card.empty {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #666;
+            font-size: 14px;
+            background-color: #222;
+            font-weight: bold;
+        }
     </style>
 </head>
 <body>
-    <p class="pc"><img src="https://avatars.githubusercontent.com/u/101383970"></p>
-    <h1>Welcome to Tavafi's Software</h1>
-    <p>Check out my latest app:</p>
-    <a href="/seatid/">🪑 SeatID — Exam Seat Label Maker</a>
+
+    <!-- Header linking to your main site -->
+    <header class="header">
+        <a href="https://tavvafi.github.io/">
+        <img src="https://avatars.githubusercontent.com/u/101383970" alt="avatar" style="width:60px;">
+             Tavafi.ir | Software Products</a>
+    </header>
+
+    <!-- Products Grid -->
+    <main class="grid-container">
+        
+        <!-- Product 1 (Your uploaded image) -->
+        <a href="https://tavvafi.github.io/seatid/" class="card">
+            <img src="https://raw.githubusercontent.com/tavvafi/seatid/refs/heads/main/seatid-pack.png" alt="SeatID Product">
+        </a>
+        <!-- Placeholders for future products -->
+        <div class="card empty">Product 2</div>
+        <div class="card empty">Product 3</div>
+        <div class="card empty">Product 4</div>
+        <div class="card empty">Product 5</div>
+        <div class="card empty">Product 6</div>
+        <div class="card empty">Product 7</div>
+        <div class="card empty">Product 8</div>
+        <div class="card empty">Product 9</div>
+        <div class="card empty">Product 10</div>
+        <div class="card empty">Product 11</div>
+        <div class="card empty">Product 12</div>
+
+    </main>
+
 </body>
-<footer style="position:absolute;bottom:10px;display:flex;">
-    <hr>
-    <p calss="pc">tavvafi@gmil.com</p>
-</footer>
 </html>
